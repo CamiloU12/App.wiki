@@ -1,1 +1,1 @@
-##¡Bienvenido a adivina la imagen! 
+#### ¡Bienvenido a adivina la imagen! 
