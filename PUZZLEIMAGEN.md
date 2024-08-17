@@ -8,5 +8,3 @@
 ## **DESCRIPCIÓN DEL PROYECTO**
 Puzzleimagen es una aplicación interactiva de puzzles visuales donde los usuarios puedan desafiar su ingenio y creatividad. La aplicación mostrará imágenes fragmentadas o distorsionadas, y el objetivo del usuario será adivinar de qué se trata la imagen. Al resolver cada puzzle, los usuarios podrán desbloquear nuevos niveles, mejorar su capacidad de observación y disfrutar de una experiencia lúdica y educativa. Esta app está diseñada para ofrecer entretenimiento, estimulación mental y una forma divertida de aprender a través del juego visual
 
-# **Enunciado del proyecto**
-Este proyecto tiene como objetivo desarrollar una aplicación móvil de puzzles visuales, en la que se presenten imágenes para que los usuarios adivinen su contenido. La app combinará elementos de juego y aprendizaje, ofreciendo una experiencia desafiante y entretenida. Con niveles progresivos de dificultad, la aplicación buscará mejorar la percepción visual, la concentración y la agudeza mental de los usuarios, mientras disfrutan de un formato de juego intuitivo y atractivo
