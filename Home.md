@@ -15,3 +15,9 @@ Este proyecto tiene como objetivo desarrollar una aplicación móvil de puzzles 
 Desarrollar una aplicación móvil de puzzles visuales que ofrezca a los usuarios una experiencia de juego atractiva y desafiante, con el propósito de mejorar su percepción visual, concentración y habilidades cognitivas a través de la resolución de imágenes que deben ser adivinadas. La aplicación estará diseñada para ser intuitiva y accesible, fomentando el aprendizaje y el entretenimiento de manera simultánea.
 
 
+# **REQUISITOS FUNCIONALES**
+
+Selección de Niveles:
+*La aplicación debe ofrecer múltiples niveles de dificultad, los cuales se desbloquean progresivamente a medida que el usuario completa los puzzles anteriores.
+*Los usuarios deben poder seleccionar el nivel que desean jugar, siempre que esté desbloqueado.
+
