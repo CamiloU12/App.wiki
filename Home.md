@@ -18,6 +18,6 @@ Desarrollar una aplicación móvil de puzzles visuales que ofrezca a los usuario
 # **REQUISITOS FUNCIONALES**
 
 Selección de Niveles:
-*La aplicación debe ofrecer múltiples niveles de dificultad, los cuales se desbloquean progresivamente a medida que el usuario completa los puzzles anteriores.
-*Los usuarios deben poder seleccionar el nivel que desean jugar, siempre que esté desbloqueado.
+* La aplicación debe ofrecer múltiples niveles de dificultad, los cuales se desbloquean progresivamente a medida que el usuario completa los puzzles anteriores.
+* Los usuarios deben poder seleccionar el nivel que desean jugar, siempre que esté desbloqueado.
 
