@@ -1,4 +1,4 @@
-## ¡Bienvenido a adivina la imagen! 
+## PUZZLEIMAGEN
 ***
  Nombre | Correo | Rol 
  -- | -- | --
