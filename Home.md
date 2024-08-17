@@ -21,3 +21,7 @@ Selección de Niveles:
 * La aplicación debe ofrecer múltiples niveles de dificultad, los cuales se desbloquean progresivamente a medida que el usuario completa los puzzles anteriores.
 * Los usuarios deben poder seleccionar el nivel que desean jugar, siempre que esté desbloqueado.
 
+Ingreso de Respuestas:
+* Los usuarios deben poder ingresar sus respuestas a través de un campo de texto o una selección de opciones.
+* La aplicación debe validar la respuesta del usuario y proporcionar retroalimentación inmediata (correcto/incorrecto).
+
