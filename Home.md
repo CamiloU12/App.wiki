@@ -1,7 +1,7 @@
 ## ¡Bienvenido a adivina la imagen! 
 ***
  Nombre | Correo | Rol 
-| -- | -- |
+ -- | -- | --
  Camilo Uribe | Juribef@ucentral.edu.co | Desarrollador 
  Vinni | Vinni9@gmail.com | Asesor 
 ***
