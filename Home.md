@@ -25,3 +25,7 @@ Ingreso de Respuestas:
 * Los usuarios deben poder ingresar sus respuestas a través de un campo de texto o una selección de opciones.
 * La aplicación debe validar la respuesta del usuario y proporcionar retroalimentación inmediata (correcto/incorrecto).
 
+Sistema de Puntuación:
+* La aplicación debe asignar puntos a los usuarios en función de la rapidez y precisión con la que resuelven los puzzles.
+* Los usuarios deben poder ver su puntuación acumulada y comparar su desempeño en una tabla de clasificación.
+
