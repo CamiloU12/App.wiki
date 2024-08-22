@@ -15,7 +15,7 @@ Es una aplicación innovadora de rompecabezas visuales que desafía a los usuari
 Desarrollar una aplicación móvil de puzzles visuales que ofrezca a los usuarios una experiencia de juego atractiva y desafiante, con el propósito de mejorar su percepción visual, concentración y habilidades cognitivas a través de la resolución de imágenes que deben ser adivinadas. La aplicación estará diseñada para ser intuitiva y accesible, fomentando el aprendizaje y el entretenimiento de manera simultánea.
 
 
-# **REQUISITOS FUNCIONALES**
+### **REQUERIMIENTOS**
 
 Requerimientos Funcionales
 
