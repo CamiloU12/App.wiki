@@ -33,3 +33,18 @@ La imagen debe volverse más clara y nítida a medida que el usuario responde co
 
 Sistema de Puntuación y Recompensas:
 Incluir un sistema que otorgue puntos, medallas u otros logros en función del desempeño del usuario en los puzzles.
+
+
+Requerimientos No Funcionales
+
+Usabilidad:
+La aplicación debe ser intuitiva y fácil de usar para diferentes grupos de usuarios, con una navegación clara y accesible.
+
+Rendimiento:
+La aplicación debe cargarse y funcionar de manera rápida y eficiente en los dispositivos.
+
+Escalabilidad:
+La aplicación debe ser capaz de manejar un aumento en el número de usuarios y el contenido sin afectar su rendimiento.
+
+Estabilidad:
+La aplicación debe ser estable y libre de errores críticos que puedan afectar la experiencia del usuario.
