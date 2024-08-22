@@ -17,7 +17,7 @@ Desarrollar una aplicación móvil de puzzles visuales que ofrezca a los usuario
 
 ## **REQUERIMIENTOS**
 
-Requerimientos Funcionales
+**Requerimientos Funcionales**
 
 Generación y Muestra de Puzzles:
 La aplicación debe permitir la generación de rompecabezas visuales a partir de imágenes que se muestran fragmentadas o distorsionadas.
@@ -35,7 +35,7 @@ Sistema de Puntuación y Recompensas:
 Incluir un sistema que otorgue puntos, medallas u otros logros en función del desempeño del usuario en los puzzles.
 
 
-Requerimientos No Funcionales
+**Requerimientos No Funcionales**
 
 Usabilidad:
 La aplicación debe ser intuitiva y fácil de usar para diferentes grupos de usuarios, con una navegación clara y accesible.
