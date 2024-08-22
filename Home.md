@@ -8,14 +8,14 @@
 ## **DESCRIPCIÓN DEL PROYECTO**
 Puzzleimagen es una aplicación de rompecabezas visuales en la que los usuarios deben adivinar imágenes fragmentadas o distorsionadas. A medida que responden correctamente a preguntas relacionadas con el tema, la imagen se vuelve progresivamente más nítida. Al resolver los rompecabezas, los usuarios desbloquean nuevos niveles, disfrutan de una experiencia educativa y entretenida
 
-# **Enunciado del proyecto**
+## **Enunciado del proyecto**
 Es una aplicación innovadora de rompecabezas visuales que desafía a los usuarios a adivinar imágenes fragmentadas o distorsionadas. Utilizando un sistema de pistas basadas en preguntas temáticas, la aplicación revela gradualmente la imagen a medida que se responden correctamente las preguntas. El objetivo del proyecto es ofrecer una experiencia educativa y entretenida que fomente la agudeza visual, la capacidad de observación y el pensamiento crítico, al mismo tiempo que permite a los usuarios desbloquear nuevos niveles y explorar contenidos diversos
 
-# **OBJETIVO**
+## **OBJETIVO**
 Desarrollar una aplicación móvil de puzzles visuales que ofrezca a los usuarios una experiencia de juego atractiva y desafiante, con el propósito de mejorar su percepción visual, concentración y habilidades cognitivas a través de la resolución de imágenes que deben ser adivinadas. La aplicación estará diseñada para ser intuitiva y accesible, fomentando el aprendizaje y el entretenimiento de manera simultánea.
 
 
-### **REQUERIMIENTOS**
+## **REQUERIMIENTOS**
 
 Requerimientos Funcionales
 
