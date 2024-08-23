@@ -1,0 +1,1 @@
+Puzzleimagen es una aplicación de rompecabezas visuales en la que los usuarios deben adivinar imágenes fragmentadas o distorsionadas. A medida que responden correctamente a preguntas relacionadas con el tema, la imagen se vuelve progresivamente más nítida. Al resolver los rompecabezas, los usuarios desbloquean nuevos niveles, disfrutan de una experiencia educativa y entretenida
