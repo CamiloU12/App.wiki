@@ -32,7 +32,7 @@ RQ-10 | Implementar una funcionalidad de ayuda o pistas que los usuarios puedan 
 ***
 
 ***
-##**HISTORIAS DE USUARIO**
+## **HISTORIAS DE USUARIO**
 
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
