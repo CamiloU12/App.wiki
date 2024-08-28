@@ -14,37 +14,20 @@ Es una aplicación innovadora de rompecabezas visuales que desafía a los usuari
 ## **OBJETIVO**
 Desarrollar una aplicación interactiva de rompecabezas visuales que desafíe a los usuarios a adivinar imágenes fragmentadas o distorsionadas respondiendo correctamente a preguntas temáticas. El enfoque principal es que los usuarios deben contestar las preguntas de manera precisa para revelar progresivamente la imagen oculta. La aplicación busca potenciar la capacidad de observación y el pensamiento crítico, proporcionando una experiencia educativa y entretenida al recompensar la correcta identificación de la imagen en la menor cantidad de preguntas.
 
-
+***
 ## **REQUERIMIENTOS**
 
-**Requerimientos Funcionales**
+ Codigo | Descripcion | Rol | Usuario Funcional
+ -- | -- | -- | --
+ RQ-01 | La aplicación debe permitir la generación de rompecabezas visuales a partir de imágenes que se muestran fragmentadas o distorsionadas. | @Admin| Usuario
+ RQ-02 | Implementar un sistema que haga preguntas relacionadas con la imagen y evalúe las respuestas para desbloquear la imagen de manera progresiva. | @Admin | Usuario
+RQ-03 | Debe haber un mecanismo para desbloquear nuevos niveles a medida que el usuario completa los niveles anteriores y resuelve los puzzles. | @Admin| Usuario
+RQ-04 | La imagen debe volverse más clara y nítida a medida que el usuario responde correctamente a las preguntas. | @Admin | Usuario
+RQ-05 | Incluir un sistema que otorgue puntos, medallas u otros logros en función del desempeño del usuario en los puzzles. | @Admin | Usuario
+RQ-06 | Proporcionar una experiencia educativa al integrar contenidos temáticos diversos en las preguntas para enriquecer el aprendizaje del usuario. | @Admin | Usuario
+RQ-07 | Asegurar que los usuarios puedan ver un historial de sus logros, incluyendo los niveles completados y los puntos obtenidos. | @Admin | Usuario
+RQ-08 | Permitir a los usuarios reiniciar un nivel o puzzle si desean intentarlo nuevamente para mejorar su puntuación. | @Admin | Usuario
+RQ-09 | Ofrecer una interfaz de usuario intuitiva que facilite la navegación y la interacción con los puzzles y las preguntas. | @Admin | Usuario
+RQ-10 | Implementar una funcionalidad de ayuda o pistas que los usuarios puedan utilizar si se encuentran atascados en un nivel. | @Admin | Usuario
 
-Generación y Muestra de Puzzles:
-La aplicación debe permitir la generación de rompecabezas visuales a partir de imágenes que se muestran fragmentadas o distorsionadas.
-
-Sistema de Preguntas y Respuestas:
-Implementar un sistema que haga preguntas relacionadas con la imagen y evalúe las respuestas para desbloquear la imagen de manera progresiva.
-
-Desbloqueo de Niveles:
-Debe haber un mecanismo para desbloquear nuevos niveles a medida que el usuario completa los niveles anteriores y resuelve los puzzles.
-
-Revelación Progresiva de Imágenes:
-La imagen debe volverse más clara y nítida a medida que el usuario responde correctamente a las preguntas.
-
-Sistema de Puntuación y Recompensas:
-Incluir un sistema que otorgue puntos, medallas u otros logros en función del desempeño del usuario en los puzzles.
-
-
-**Requerimientos No Funcionales**
-
-Usabilidad:
-La aplicación debe ser intuitiva y fácil de usar para diferentes grupos de usuarios, con una navegación clara y accesible.
-
-Rendimiento:
-La aplicación debe cargarse y funcionar de manera rápida y eficiente en los dispositivos.
-
-Escalabilidad:
-La aplicación debe ser capaz de manejar un aumento en el número de usuarios y el contenido sin afectar su rendimiento.
-
-Estabilidad:
-La aplicación debe ser estable y libre de errores críticos que puedan afectar la experiencia del usuario.
+***
