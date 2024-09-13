@@ -1,4 +1,3 @@
-## Modelo Conceptual
 ***
  Nombre | Correo | Rol 
  -- | -- | --
