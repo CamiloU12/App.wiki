@@ -1,7 +1,8 @@
  Código | Nombre | Descripción | Responsable
  -- | -- | -- | --
  HU001 | Generar Puzzle Visual | Como usuario, quiero que la aplicación genere un rompecabezas visual fragmentado o distorsionado con el titulo de la 
- tematica. Esta HU es necesaria para ofrecer la funcionalidad central de la aplicación | @Admin
+tematica. Esta HU es necesaria para ofrecer la funcionalidad central de la aplicación | @Admin
+
  HU002 | Sistema de Preguntas y Respuestasl | Como usuario, quiero responder preguntas relacionadas con el tema del rompecabezas para poder desbloquear 
  la imagen progresivamente. Esta HU es necesaria para permitir la revelación de la imagen y la progresión del juego. | @Admin
  HU003 | Desbloquear Niveles | Como usuario, quiero desbloquear nuevos niveles al completar rompecabezas existentes, para seguir disfrutando de la 
