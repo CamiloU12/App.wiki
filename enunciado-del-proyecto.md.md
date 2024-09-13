@@ -1,0 +1,3 @@
+Enunciado del proyecto
+
+Es una aplicación innovadora de rompecabezas visuales que desafía a los usuarios a adivinar imágenes fragmentadas o distorsionadas. Utilizando un sistema de pistas basadas en preguntas temáticas, la aplicación revela gradualmente la imagen a medida que se responden correctamente las preguntas. El objetivo del proyecto es ofrecer una experiencia educativa y entretenida que fomente la agudeza visual, la capacidad de observación y el pensamiento crítico, al mismo tiempo que permite a los usuarios desbloquear nuevos niveles y explorar contenidos diversos
