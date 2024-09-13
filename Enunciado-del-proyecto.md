@@ -3,3 +3,9 @@ Este proyecto tiene como objetivo desarrollar una aplicación de rompecabezas vi
 El proyecto también incorpora un sistema de puntos, logros y recompensas, permitiendo a los usuarios acumular puntos que pueden ser usados para obtener pistas o ayudas en momentos de dificultad. Además, se incluirán mecanismos para que los usuarios puedan revisar su progreso y reiniciar niveles si desean mejorar sus resultados. La propuesta busca proporcionar una experiencia educativa dinámica y envolvente, haciendo del aprendizaje un proceso lúdico e interactivo.
 
 La aplicación está diseñada con un enfoque en la flexibilidad y la rejugabilidad, ofreciendo una amplia variedad de temáticas y niveles que permiten a los usuarios explorar distintos contenidos mientras mejoran sus habilidades. Los rompecabezas están pensados para ajustarse a diferentes tipos de usuarios, desde aquellos que buscan un desafío rápido hasta quienes desean una experiencia más prolongada y educativa. De esta manera, el proyecto no solo busca entretener, sino también convertirse en una herramienta valiosa para el desarrollo cognitivo y la adquisición de nuevos conocimientos
+
+* Adivianar imágenes relacionadas con una temática específica a través de preguntas referente al tema de la imagen.
+* Descubrir nuevos niveles o rompecabezas.
+* Desbloquear ayudas utilizando puntos acumulados, como la eliminación de respuestas incorrectas o la oportunidad de volver a intentar una pregunta.
+* Reiniciar niveles ya completados para mejorar el desempeño o intentar resolverlos de nuevo.
+* Consultar el historial de logros para ver el progreso, los niveles completados y las mejores puntuaciones obtenidas.
