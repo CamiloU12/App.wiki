@@ -1,5 +1,5 @@
  Código | Nombre | Complejidad | S1 | S2 | S3 
- -- | -- | -- | --
+ -- | -- | -- | -- | -- | --
  HU001 | Generar Puzzle Visual | M-24 | X
  HU002 | Sistema de Preguntas y Respuestas | S-12 | | X
  HU003 | Desbloquear Niveles | M-30 
