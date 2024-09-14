@@ -1,7 +1,7 @@
  Código | Nombre | Descripción | Responsable
  -- | -- | -- | --
  HU001 | Generar Puzzle Visual | Como usuario, quiero que la aplicación genere un rompecabezas visual fragmentado o distorsionado con el titulo de la tematica. Esta HU es necesaria para ofrecer la funcionalidad central de la aplicación | @Admin 
- HU002 | Sistema de Preguntas y Respuestasl | Como usuario, quiero responder preguntas relacionadas con el tema del rompecabezas para poder desbloquear la imagen progresivamente. Esta HU es necesaria para permitir la revelación de la imagen y la progresión del juego. | @Admin
+ HU002 | Sistema de Preguntas y Respuestas | Como usuario, quiero responder preguntas relacionadas con el tema del rompecabezas para poder desbloquear la imagen progresivamente. Esta HU es necesaria para permitir la revelación de la imagen y la progresión del juego. | @Admin
  HU003 | Desbloquear Niveles | Como usuario, quiero desbloquear nuevos niveles al completar rompecabezas existentes, para seguir disfrutando de la aplicación y enfrentar desafíos más avanzados. Esta HU es necesaria para mantener el interés y la progresión en la aplicación. | @Admin
  HU004 | Revelación Progresiva de Imágenes | Como usuario, quiero que la imagen se vuelva más clara y nítida a medida que respondo correctamente a las preguntas, para poder identificarla completamente. Esta HU es fundamental para la mecánica del juego y la satisfacción del usuario. | @Admin
  HU005 | Sistema de Puntuación y Recompensas | Como usuario, quiero recibir puntos, medallas u otros logros en función de mi desempeño en los rompecabezas, para sumar estos puntos en mi usuario. Esta HU es necesaria para poder guardar el puntaje obtenido en cada nivel. | @Admin
